@@ -1,0 +1,17 @@
+body {
+  font-family: system-ui, sans-serif;
+  background: #0d1117;
+  color: #e6edf3;
+  display: flex;
+  justify-content: center;
+  padding-top: 10vh;
+}
+main { max-width: 480px; text-align: center; }
+button {
+  background: #2271ff;
+  color: white;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 6px;
+  cursor: pointer;
+}
